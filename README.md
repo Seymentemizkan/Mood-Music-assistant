@@ -4,7 +4,9 @@ A smart music recommendation application that uses AI to understand your emotion
 
 ## Overview
 
-Mood Music combines OpenAI's language understanding capabilities with Spotify's extensive music library to deliver personalized music recommendations based on your emotional state. Simply describe how you're feeling, and the application will analyze your mood, search for matching songs, and provide curated recommendations.
+Mood Music combines OpenAI's language understanding capabilities with Spotify's extensive music library and the ReccoBeats recommendation engine to deliver personalized music recommendations based on your emotional state. Simply describe how you're feeling, and the application will analyze your mood, search for matching songs, and provide curated recommendations.
+
+Spotify's `/v1/recommendations` and `/v1/audio-features` endpoints were deprecated for new applications, so recommendations and audio-feature analysis are powered by **ReccoBeats** (https://reccobeats.com). Spotify is still used for search, track metadata, and playback links.
 
 ## Features
 
@@ -33,7 +35,8 @@ Mood Music combines OpenAI's language understanding capabilities with Spotify's 
 
 - **Streamlit**: Web application framework
 - **OpenAI API**: Natural language processing and mood analysis
-- **Spotify API**: Music data and recommendations
+- **ReccoBeats API**: Track recommendations and audio features (replaces Spotify's deprecated endpoints)
+- **Spotify API**: Track search, metadata enrichment, and playback links
 - **SQLite**: Local database for history storage
 - **Python**: Core programming language
 
